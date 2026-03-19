@@ -1,0 +1,28 @@
+<UserControl  x:Class="DB20.Views.AuthUC"
+              xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+            >
+  <Grid>
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Vertical">
+      <StackPanel Orientation="Horizontal">
+
+        <StackPanel Orientation="Vertical">
+          <TextBlock>Логин</TextBlock>
+          <TextBlock>Пароль</TextBlock>
+          </StackPanel>
+
+          <StackPanel Orientation="Vertical">
+            <TextBox x:Name="LoginTextBox"/>
+            <TextBox x:Name="PasswordTextBox"/>
+            </StackPanel>
+
+            </StackPanel>
+            <Button x:Name="LoginButton">Войти</Button>
+
+            </StackPanel>
+            </Grid>
+  
+</UserControl>
